@@ -1,22 +1,32 @@
-#### 介绍
-这是我的个人博客项目，是学习完springboot+vue后的前后端分离练手项目。
+# Spring Boot + Vue Blog
 
-#### 前端
-核心框架：
+[中文](README.zh-CN.md)
 
-* Vue框架：Vue2.6.11、Vue Router、Vuex、vue/cli4.5.12
-* UI框架：Element UI框架
-* 异步请求：axios
+A full-stack personal blog project built with a separated frontend and backend architecture.
 
-#### 后端
-* 核心框架：Spring Boot
-* 安全框架：shiro
-* Token 认证：jwt
-* 持久层框架：MyBatisPlus
-* java版本：JDK8
+## Tech Stack
 
-#### 安装教程
+### Frontend
+- Vue 2.6.11
+- Vue Router
+- Vuex
+- Vue CLI 4.5.12
+- Element UI
+- Axios
 
-1.  执行sql文件
-2.  安装redis，mysql进行配置
-3.  npm启动前端页面
+### Backend
+- Spring Boot
+- Apache Shiro
+- JWT (token authentication)
+- MyBatis-Plus
+- JDK 8
+
+## Getting Started
+
+1. Import and execute the SQL script.
+2. Install and configure MySQL and Redis.
+3. Start the frontend app with npm.
+
+## Notes
+
+This project was created as a hands-on practice project after learning Spring Boot + Vue.
